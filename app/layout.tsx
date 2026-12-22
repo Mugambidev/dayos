@@ -2,34 +2,25 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'DayOS — Your Personal Daily OS',
-  description: 'A beautiful AI-powered productivity dashboard for your everyday life.',
+  title: 'DayOS',
+  description: 'A private place for tasks, habits, notes and focus.',
   manifest: '/manifest.json',
-  appleWebApp: {
-    capable: true,
-    statusBarStyle: 'black-translucent',
-    title: 'DayOS',
-  },
+  icons: { icon: '/icons/icon-192.png', apple: '/icons/icon-180.png' },
+  appleWebApp: { capable: true, statusBarStyle: 'black-translucent', title: 'DayOS' },
+  robots: { index: false, follow: false },
 }
 
 export const viewport: Viewport = {
-  themeColor: '#08090e',
   width: 'device-width',
   initialScale: 1,
-  maximumScale: 1,
+  viewportFit: 'cover',
+  themeColor: '#16213f',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <link rel="apple-touch-icon" href="/icons/icon-192.svg" />
-        <meta name="apple-mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-      </head>
-      <body className="noise scanlines antialiased">
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   )
 }

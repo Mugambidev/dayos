@@ -1,37 +1,29 @@
 {
   "name": "dayos",
-  "version": "0.2.0",
+  "version": "3.0.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "test": "node --test --experimental-strip-types --no-warnings tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
     "db:push": "prisma db push",
     "db:studio": "prisma studio",
     "postinstall": "prisma generate",
-    "vercel-build": "prisma generate && next build",
-    "db:push:prod": "prisma db push"
+    "vercel-build": "prisma db push && next build"
   },
   "dependencies": {
-    "@google/generative-ai": "^0.11.0",
     "@prisma/client": "^5.22.0",
-    "clsx": "^2.1.0",
-    "framer-motion": "^11.0.0",
-    "lucide-react": "^0.356.0",
-    "next": "^16.2.4",
-    "react": "^18",
-    "react-dom": "^18",
-    "tailwind-merge": "^2.2.1"
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@types/node": "^20",
-    "@types/react": "^18",
-    "@types/react-dom": "^18",
-    "autoprefixer": "^10.0.1",
-    "postcss": "^8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "prisma": "^5.22.0",
-    "tailwindcss": "^3.3.0",
     "typescript": "^5"
   }
 }

@@ -1,37 +1,18 @@
 {
-  "name": "DayOS — Personal Daily OS",
+  "name": "DayOS",
   "short_name": "DayOS",
-  "description": "Your AI-powered personal productivity dashboard",
+  "description": "A private place for tasks, habits, notes and focus.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#08090e",
-  "theme_color": "#08090e",
-  "orientation": "portrait-primary",
+  "background_color": "#16213f",
+  "theme_color": "#16213f",
   "icons": [
-    {
-      "src": "/icons/icon-192.svg",
-      "sizes": "192x192",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "/icons/icon-512.svg",
-      "sizes": "512x512",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ],
-  "categories": ["productivity", "utilities"],
   "shortcuts": [
-    {
-      "name": "Daily Brief",
-      "url": "/?tab=brief",
-      "description": "View your AI morning summary"
-    },
-    {
-      "name": "Focus Timer",
-      "url": "/?tab=focus",
-      "description": "Start a focus session"
-    }
+    { "name": "Focus", "url": "/?tab=focus" },
+    { "name": "Notes", "url": "/?tab=notes" }
   ]
 }
